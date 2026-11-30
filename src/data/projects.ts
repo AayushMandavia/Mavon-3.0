@@ -5,45 +5,45 @@ export const PROJECTS: Project[] = [
     "visibleInHome": true,
     "pos": "left",
     "size": "large",
-    "title": "Elaris",
-    "subTitle": "Luxury residential architecture and interior showcase with bespoke digital presentation.",
+    "title": "Fragria",
+    "subTitle": "Luxury fragrance boutique offering an immersive sensory shopping experience.",
     "year": "2025",
-    "image": "/images/previews/elaris-residence.jpg",
-    "mobileImage": "/images/previews/elaris-residence.jpg",
+    "image": "/images/previews/fragria.png",
+    "mobileImage": "/images/previews/fragria.png",
     "category": [
-      "Architecture",
-      "Interior Design",
-      "Luxury Living",
-      "Web Experience"
+      "Luxury E-Commerce",
+      "Artisanal Fragrance",
+      "Brand Identity",
+      "Motion Design"
     ],
-    "slug": "elaris",
+    "slug": "fragria",
     "buttonText": "View Live",
-    "buttonUrl": "https://elarisresidence.vercel.app/",
+    "buttonUrl": "https://fragria.vercel.app/",
     "tabs": [
       {
         "id": "challenge",
         "label": "The challenge",
-        "content": "Elaris required an ultra-refined digital presentation capturing the architectural finesse and understated luxury of their residential development."
+        "content": "Translating the invisible nuances of olfactory luxury and perfume notes into a rich, tactile digital storefront."
       },
       {
         "id": "approach",
         "label": "Approach",
-        "content": "We crafted an editorial, typography-forward web experience with fluid transitions, ambient lighting effects, and immersive architectural galleries."
+        "content": "We integrated warm earthy color palettes, subtle aroma note breakdowns, and cinematic product reveals."
       },
       {
         "id": "outcome",
         "label": "Outcome",
-        "content": "A prestigious digital sanctuary reflecting the physical property, accelerating buyer inquiries and enhancing brand distinction."
+        "content": "A captivating shopping destination with industry-leading dwell time and remarkable customer retention."
       },
       {
         "id": "wedid",
         "label": "What we did",
-        "content": "<ul><li>Architectural UI/UX design</li><li>Bespoke motion interactions</li><li>High-performance web development</li><li>Responsive luxury showcase</li></ul>"
+        "content": "<ul><li>Fragrance note pyramid UI</li><li>Sensory storytelling & visuals</li><li>Bespoke boutique e-commerce</li><li>Custom interactive animations</li></ul>"
       }
     ],
     "content": [
       {
-        "image": "/images/previews/elaris-residence.jpg",
+        "image": "/images/previews/fragria.png",
         "layout": "single"
       }
     ]
@@ -99,6 +99,53 @@ export const PROJECTS: Project[] = [
     "visibleInHome": true,
     "pos": "left",
     "size": "large",
+    "title": "Melt",
+    "subTitle": "Vibrant artisanal ice cream concept with playful interactions and dynamic branding.",
+    "year": "2025",
+    "image": "/images/previews/melt-theory.png",
+    "mobileImage": "/images/previews/melt-theory.png",
+    "category": [
+      "Food & Beverage",
+      "Creative Branding",
+      "Digital Store",
+      "Motion Design"
+    ],
+    "slug": "melt",
+    "buttonText": "View Live",
+    "buttonUrl": "https://icecream-melt.vercel.app/",
+    "tabs": [
+      {
+        "id": "challenge",
+        "label": "The challenge",
+        "content": "Conveying the joyful indulgence and artisanal craftsmanship of craft ice cream flavors through playful digital design."
+      },
+      {
+        "id": "approach",
+        "label": "Approach",
+        "content": "We introduced bouncy physics-inspired animations, scoop customization modules, and high-energy pastel aesthetics."
+      },
+      {
+        "id": "outcome",
+        "label": "Outcome",
+        "content": "An unforgettable brand experience that went viral on social channels, sparking immense brand recognition."
+      },
+      {
+        "id": "wedid",
+        "label": "What we did",
+        "content": "<ul><li>Playful visual design identity</li><li>Interactive flavor builder</li><li>Custom motion illustrations</li><li>Store locator & catering booking</li></ul>"
+      }
+    ],
+    "content": [
+      {
+        "image": "/images/previews/melt-theory.png",
+        "layout": "single"
+      }
+    ]
+  },
+  {
+    "visibleInHome": true,
+    "pos": "center",
+    "size": "xlarge",
     "title": "Nova",
     "subTitle": "Modern sustainable energy platform empowering the transition to clean renewable power.",
     "year": "2025",
@@ -144,94 +191,47 @@ export const PROJECTS: Project[] = [
   },
   {
     "visibleInHome": true,
-    "pos": "center",
-    "size": "xlarge",
-    "title": "Billzy",
-    "subTitle": "Next-generation billing performance and automated invoicing management platform.",
-    "year": "2025",
-    "image": "/images/previews/billzy.png",
-    "mobileImage": "/images/previews/billzy.png",
-    "category": [
-      "SaaS Platform",
-      "Fintech",
-      "Product Design",
-      "Dashboard UI"
-    ],
-    "slug": "billzy",
-    "buttonText": "View Live",
-    "buttonUrl": "https://billzy-app.vercel.app/",
-    "tabs": [
-      {
-        "id": "challenge",
-        "label": "The challenge",
-        "content": "Billzy required an intuitive SaaS dashboard simplifying complex multi-currency invoicing, tax compliance, and automated recurring billing."
-      },
-      {
-        "id": "approach",
-        "label": "Approach",
-        "content": "We designed an ergonomic UI system prioritizing clarity, financial metric data visualization, and frictionless one-click actions."
-      },
-      {
-        "id": "outcome",
-        "label": "Outcome",
-        "content": "Accelerated user onboarding, zero learning curve for business owners, and highly efficient revenue cycle management."
-      },
-      {
-        "id": "wedid",
-        "label": "What we did",
-        "content": "<ul><li>Financial dashboard UI/UX</li><li>Data visualization design</li><li>SaaS application front-end</li><li>Design system tokenization</li></ul>"
-      }
-    ],
-    "content": [
-      {
-        "image": "/images/previews/billzy.png",
-        "layout": "single"
-      }
-    ]
-  },
-  {
-    "visibleInHome": true,
     "pos": "right",
     "size": "large",
-    "title": "Fragria",
-    "subTitle": "Luxury fragrance boutique offering an immersive sensory shopping experience.",
+    "title": "Arden Residence",
+    "subTitle": "Premium architectural development featuring curated residences and elegant living spaces.",
     "year": "2025",
-    "image": "/images/previews/fragria.png",
-    "mobileImage": "/images/previews/fragria.png",
+    "image": "/images/previews/arden-residence.jpg",
+    "mobileImage": "/images/previews/arden-residence.jpg",
     "category": [
-      "Luxury E-Commerce",
-      "Artisanal Fragrance",
-      "Brand Identity",
-      "Motion Design"
+      "Real Estate",
+      "Architecture",
+      "Luxury Branding",
+      "Web Design"
     ],
-    "slug": "fragria",
+    "slug": "arden-residence",
     "buttonText": "View Live",
-    "buttonUrl": "https://fragria.vercel.app/",
+    "buttonUrl": "https://ardenresidence.vercel.app/",
     "tabs": [
       {
         "id": "challenge",
         "label": "The challenge",
-        "content": "Translating the invisible nuances of olfactory luxury and perfume notes into a rich, tactile digital storefront."
+        "content": "Creating a sophisticated digital sales environment for high-net-worth real estate buyers and investors."
       },
       {
         "id": "approach",
         "label": "Approach",
-        "content": "We integrated warm earthy color palettes, subtle aroma note breakdowns, and cinematic product reveals."
+        "content": "We highlighted expansive floor plans, high-res 3D architectural renders, and neighbourhood lifestyle amenities."
       },
       {
         "id": "outcome",
         "label": "Outcome",
-        "content": "A captivating shopping destination with industry-leading dwell time and remarkable customer retention."
+        "content": "Pre-sales inquiries achieved record targets within the first month of online showcase launch."
       },
       {
         "id": "wedid",
         "label": "What we did",
-        "content": "<ul><li>Fragrance note pyramid UI</li><li>Sensory storytelling & visuals</li><li>Bespoke boutique e-commerce</li><li>Custom interactive animations</li></ul>"
+        "content": "<ul><li>Luxury real estate landing design</li><li>Interactive floor plan explorer</li><li>Lifestyle showcase integration</li><li>Private inquiry scheduling</li></ul>"
       }
     ],
     "content": [
       {
-        "image": "/images/previews/fragria.png",
+        "image": "/images/previews/arden-residence.jpg",
         "layout": "single"
       }
     ]
@@ -239,6 +239,194 @@ export const PROJECTS: Project[] = [
   {
     "visibleInHome": true,
     "pos": "left",
+    "size": "medium",
+    "title": "Dopo",
+    "subTitle": "Sleek industrial product showcase and consumer electronics brand platform.",
+    "year": "2025",
+    "image": "/images/previews/oppo-powerbank.png",
+    "mobileImage": "/images/previews/oppo-powerbank.png",
+    "category": [
+      "Consumer Tech",
+      "Industrial Design",
+      "Hardware",
+      "Product Launch"
+    ],
+    "slug": "dopo",
+    "buttonText": "View Live",
+    "buttonUrl": "https://dopo-nu.vercel.app/",
+    "tabs": [
+      {
+        "id": "challenge",
+        "label": "The challenge",
+        "content": "Highlighting precision engineering, battery specifications, and premium materials of next-gen power hardware."
+      },
+      {
+        "id": "approach",
+        "label": "Approach",
+        "content": "We created exploded product views, scroll-triggered component reveals, and high-tech minimalist styling."
+      },
+      {
+        "id": "outcome",
+        "label": "Outcome",
+        "content": "A compelling launch page driving sell-out pre-orders upon product release."
+      },
+      {
+        "id": "wedid",
+        "label": "What we did",
+        "content": "<ul><li>Hardware showcase storytelling</li><li>Scroll-based 3D component animations</li><li>Technical spec comparison tool</li><li>High-conversion pre-order funnels</li></ul>"
+      }
+    ],
+    "content": [
+      {
+        "image": "/images/previews/oppo-powerbank.png",
+        "layout": "single"
+      }
+    ]
+  },
+  {
+    "visibleInHome": true,
+    "pos": "center",
+    "size": "xlarge",
+    "title": "Blue Sea Carriers",
+    "subTitle": "Global maritime logistics and freight tracking platform connecting world trade.",
+    "year": "2025",
+    "image": "/images/previews/freight.png",
+    "mobileImage": "/images/previews/freight.png",
+    "category": [
+      "Logistics",
+      "Maritime Trade",
+      "Global Supply Chain",
+      "Portal UI"
+    ],
+    "slug": "blue-sea-carriers",
+    "buttonText": "View Live",
+    "buttonUrl": "https://blueseacarriers.vercel.app/",
+    "tabs": [
+      {
+        "id": "challenge",
+        "label": "The challenge",
+        "content": "Modernizing corporate maritime shipping communications with real-time cargo tracking and instant rate quotes."
+      },
+      {
+        "id": "approach",
+        "label": "Approach",
+        "content": "We engineered an ocean-inspired blue architectural UI with clear schedule search, container lookup, and fleet highlights."
+      },
+      {
+        "id": "outcome",
+        "label": "Outcome",
+        "content": "Streamlined freight operations and significantly reduced support call volume through self-serve portal tools."
+      },
+      {
+        "id": "wedid",
+        "label": "What we did",
+        "content": "<ul><li>Maritime brand digital transformation</li><li>Shipment tracking interface</li><li>Instant freight quote calculator</li><li>Vessel fleet directory</li></ul>"
+      }
+    ],
+    "content": [
+      {
+        "image": "/images/previews/freight.png",
+        "layout": "single"
+      }
+    ]
+  },
+  {
+    "visibleInHome": true,
+    "pos": "right",
+    "size": "small",
+    "title": "Elaris",
+    "subTitle": "Luxury residential architecture and interior showcase with bespoke digital presentation.",
+    "year": "2025",
+    "image": "/images/previews/elaris-residence.jpg",
+    "mobileImage": "/images/previews/elaris-residence.jpg",
+    "category": [
+      "Architecture",
+      "Interior Design",
+      "Luxury Living",
+      "Web Experience"
+    ],
+    "slug": "elaris",
+    "buttonText": "View Live",
+    "buttonUrl": "https://elarisresidence.vercel.app/",
+    "tabs": [
+      {
+        "id": "challenge",
+        "label": "The challenge",
+        "content": "Elaris required an ultra-refined digital presentation capturing the architectural finesse and understated luxury of their residential development."
+      },
+      {
+        "id": "approach",
+        "label": "Approach",
+        "content": "We crafted an editorial, typography-forward web experience with fluid transitions, ambient lighting effects, and immersive architectural galleries."
+      },
+      {
+        "id": "outcome",
+        "label": "Outcome",
+        "content": "A prestigious digital sanctuary reflecting the physical property, accelerating buyer inquiries and enhancing brand distinction."
+      },
+      {
+        "id": "wedid",
+        "label": "What we did",
+        "content": "<ul><li>Architectural UI/UX design</li><li>Bespoke motion interactions</li><li>High-performance web development</li><li>Responsive luxury showcase</li></ul>"
+      }
+    ],
+    "content": [
+      {
+        "image": "/images/previews/elaris-residence.jpg",
+        "layout": "single"
+      }
+    ]
+  },
+  {
+    "visibleInHome": true,
+    "pos": "left",
+    "size": "large",
+    "title": "Vayne",
+    "subTitle": "Contemporary fashion e-commerce storefront with high-end editorial aesthetics.",
+    "year": "2025",
+    "image": "/images/previews/vayne.png",
+    "mobileImage": "/images/previews/vayne.png",
+    "category": [
+      "E-Commerce",
+      "Fashion Design",
+      "Digital Retail",
+      "Brand Identity"
+    ],
+    "slug": "vayne",
+    "buttonText": "View Live",
+    "buttonUrl": "https://vayne-store.vercel.app/",
+    "tabs": [
+      {
+        "id": "challenge",
+        "label": "The challenge",
+        "content": "Vayne needed an avant-garde digital storefront conveying modern minimalism while ensuring seamless conversion funnels."
+      },
+      {
+        "id": "approach",
+        "label": "Approach",
+        "content": "We designed a high-contrast editorial interface emphasizing garment textures, micro-interactions, and instant checkout flow."
+      },
+      {
+        "id": "outcome",
+        "label": "Outcome",
+        "content": "A high-conversion fashion experience establishing Vayne as a premier contemporary label in digital commerce."
+      },
+      {
+        "id": "wedid",
+        "label": "What we did",
+        "content": "<ul><li>Editorial e-commerce design</li><li>Product interaction architecture</li><li>Mobile-first cart & checkout</li><li>Dynamic lookbook storytelling</li></ul>"
+      }
+    ],
+    "content": [
+      {
+        "image": "/images/previews/vayne.png",
+        "layout": "single"
+      }
+    ]
+  },
+  {
+    "visibleInHome": true,
+    "pos": "right",
     "size": "medium",
     "title": "Walmart - ERP",
     "subTitle": "Comprehensive enterprise resource planning system for retail and logistics operations.",
@@ -332,235 +520,47 @@ export const PROJECTS: Project[] = [
   },
   {
     "visibleInHome": true,
-    "pos": "right",
-    "size": "small",
-    "title": "Arden Residence",
-    "subTitle": "Premium architectural development featuring curated residences and elegant living spaces.",
-    "year": "2025",
-    "image": "/images/previews/arden-residence.jpg",
-    "mobileImage": "/images/previews/arden-residence.jpg",
-    "category": [
-      "Real Estate",
-      "Architecture",
-      "Luxury Branding",
-      "Web Design"
-    ],
-    "slug": "arden-residence",
-    "buttonText": "View Live",
-    "buttonUrl": "https://ardenresidence.vercel.app/",
-    "tabs": [
-      {
-        "id": "challenge",
-        "label": "The challenge",
-        "content": "Creating a sophisticated digital sales environment for high-net-worth real estate buyers and investors."
-      },
-      {
-        "id": "approach",
-        "label": "Approach",
-        "content": "We highlighted expansive floor plans, high-res 3D architectural renders, and neighbourhood lifestyle amenities."
-      },
-      {
-        "id": "outcome",
-        "label": "Outcome",
-        "content": "Pre-sales inquiries achieved record targets within the first month of online showcase launch."
-      },
-      {
-        "id": "wedid",
-        "label": "What we did",
-        "content": "<ul><li>Luxury real estate landing design</li><li>Interactive floor plan explorer</li><li>Lifestyle showcase integration</li><li>Private inquiry scheduling</li></ul>"
-      }
-    ],
-    "content": [
-      {
-        "image": "/images/previews/arden-residence.jpg",
-        "layout": "single"
-      }
-    ]
-  },
-  {
-    "visibleInHome": true,
-    "pos": "left",
-    "size": "large",
-    "title": "Melt",
-    "subTitle": "Vibrant artisanal ice cream concept with playful interactions and dynamic branding.",
-    "year": "2025",
-    "image": "/images/previews/melt-theory.png",
-    "mobileImage": "/images/previews/melt-theory.png",
-    "category": [
-      "Food & Beverage",
-      "Creative Branding",
-      "Digital Store",
-      "Motion Design"
-    ],
-    "slug": "melt",
-    "buttonText": "View Live",
-    "buttonUrl": "https://icecream-melt.vercel.app/",
-    "tabs": [
-      {
-        "id": "challenge",
-        "label": "The challenge",
-        "content": "Conveying the joyful indulgence and artisanal craftsmanship of craft ice cream flavors through playful digital design."
-      },
-      {
-        "id": "approach",
-        "label": "Approach",
-        "content": "We introduced bouncy physics-inspired animations, scoop customization modules, and high-energy pastel aesthetics."
-      },
-      {
-        "id": "outcome",
-        "label": "Outcome",
-        "content": "An unforgettable brand experience that went viral on social channels, sparking immense brand recognition."
-      },
-      {
-        "id": "wedid",
-        "label": "What we did",
-        "content": "<ul><li>Playful visual design identity</li><li>Interactive flavor builder</li><li>Custom motion illustrations</li><li>Store locator & catering booking</li></ul>"
-      }
-    ],
-    "content": [
-      {
-        "image": "/images/previews/melt-theory.png",
-        "layout": "single"
-      }
-    ]
-  },
-  {
-    "visibleInHome": true,
-    "pos": "right",
-    "size": "medium",
-    "title": "Vayne",
-    "subTitle": "Contemporary fashion e-commerce storefront with high-end editorial aesthetics.",
-    "year": "2025",
-    "image": "/images/previews/vayne.png",
-    "mobileImage": "/images/previews/vayne.png",
-    "category": [
-      "E-Commerce",
-      "Fashion Design",
-      "Digital Retail",
-      "Brand Identity"
-    ],
-    "slug": "vayne",
-    "buttonText": "View Live",
-    "buttonUrl": "https://vayne-store.vercel.app/",
-    "tabs": [
-      {
-        "id": "challenge",
-        "label": "The challenge",
-        "content": "Vayne needed an avant-garde digital storefront conveying modern minimalism while ensuring seamless conversion funnels."
-      },
-      {
-        "id": "approach",
-        "label": "Approach",
-        "content": "We designed a high-contrast editorial interface emphasizing garment textures, micro-interactions, and instant checkout flow."
-      },
-      {
-        "id": "outcome",
-        "label": "Outcome",
-        "content": "A high-conversion fashion experience establishing Vayne as a premier contemporary label in digital commerce."
-      },
-      {
-        "id": "wedid",
-        "label": "What we did",
-        "content": "<ul><li>Editorial e-commerce design</li><li>Product interaction architecture</li><li>Mobile-first cart & checkout</li><li>Dynamic lookbook storytelling</li></ul>"
-      }
-    ],
-    "content": [
-      {
-        "image": "/images/previews/vayne.png",
-        "layout": "single"
-      }
-    ]
-  },
-  {
-    "visibleInHome": true,
-    "pos": "center",
-    "size": "xlarge",
-    "title": "Dopo",
-    "subTitle": "Sleek industrial product showcase and consumer electronics brand platform.",
-    "year": "2025",
-    "image": "/images/previews/oppo-powerbank.png",
-    "mobileImage": "/images/previews/oppo-powerbank.png",
-    "category": [
-      "Consumer Tech",
-      "Industrial Design",
-      "Hardware",
-      "Product Launch"
-    ],
-    "slug": "dopo",
-    "buttonText": "View Live",
-    "buttonUrl": "https://dopo-nu.vercel.app/",
-    "tabs": [
-      {
-        "id": "challenge",
-        "label": "The challenge",
-        "content": "Highlighting precision engineering, battery specifications, and premium materials of next-gen power hardware."
-      },
-      {
-        "id": "approach",
-        "label": "Approach",
-        "content": "We created exploded product views, scroll-triggered component reveals, and high-tech minimalist styling."
-      },
-      {
-        "id": "outcome",
-        "label": "Outcome",
-        "content": "A compelling launch page driving sell-out pre-orders upon product release."
-      },
-      {
-        "id": "wedid",
-        "label": "What we did",
-        "content": "<ul><li>Hardware showcase storytelling</li><li>Scroll-based 3D component animations</li><li>Technical spec comparison tool</li><li>High-conversion pre-order funnels</li></ul>"
-      }
-    ],
-    "content": [
-      {
-        "image": "/images/previews/oppo-powerbank.png",
-        "layout": "single"
-      }
-    ]
-  },
-  {
-    "visibleInHome": true,
     "pos": "left",
     "size": "small",
-    "title": "Blue Sea Carriers",
-    "subTitle": "Global maritime logistics and freight tracking platform connecting world trade.",
+    "title": "Billzy",
+    "subTitle": "Next-generation billing performance and automated invoicing management platform.",
     "year": "2025",
-    "image": "/images/previews/freight.png",
-    "mobileImage": "/images/previews/freight.png",
+    "image": "/images/previews/billzy.png",
+    "mobileImage": "/images/previews/billzy.png",
     "category": [
-      "Logistics",
-      "Maritime Trade",
-      "Global Supply Chain",
-      "Portal UI"
+      "SaaS Platform",
+      "Fintech",
+      "Product Design",
+      "Dashboard UI"
     ],
-    "slug": "blue-sea-carriers",
+    "slug": "billzy",
     "buttonText": "View Live",
-    "buttonUrl": "https://blueseacarriers.vercel.app/",
+    "buttonUrl": "https://billzy-app.vercel.app/",
     "tabs": [
       {
         "id": "challenge",
         "label": "The challenge",
-        "content": "Modernizing corporate maritime shipping communications with real-time cargo tracking and instant rate quotes."
+        "content": "Billzy required an intuitive SaaS dashboard simplifying complex multi-currency invoicing, tax compliance, and automated recurring billing."
       },
       {
         "id": "approach",
         "label": "Approach",
-        "content": "We engineered an ocean-inspired blue architectural UI with clear schedule search, container lookup, and fleet highlights."
+        "content": "We designed an ergonomic UI system prioritizing clarity, financial metric data visualization, and frictionless one-click actions."
       },
       {
         "id": "outcome",
         "label": "Outcome",
-        "content": "Streamlined freight operations and significantly reduced support call volume through self-serve portal tools."
+        "content": "Accelerated user onboarding, zero learning curve for business owners, and highly efficient revenue cycle management."
       },
       {
         "id": "wedid",
         "label": "What we did",
-        "content": "<ul><li>Maritime brand digital transformation</li><li>Shipment tracking interface</li><li>Instant freight quote calculator</li><li>Vessel fleet directory</li></ul>"
+        "content": "<ul><li>Financial dashboard UI/UX</li><li>Data visualization design</li><li>SaaS application front-end</li><li>Design system tokenization</li></ul>"
       }
     ],
     "content": [
       {
-        "image": "/images/previews/freight.png",
+        "image": "/images/previews/billzy.png",
         "layout": "single"
       }
     ]
